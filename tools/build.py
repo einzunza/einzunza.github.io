@@ -73,7 +73,7 @@ def authors_md(lst):
 
 TYPE_LABEL = OrderedDict([
     ("article", "Journal articles"),
-    ("book", "Edited book"),
+    ("book", "Edited books"),
     ("chapter", "Book chapters (international publishers)"),
     ("proceedings", "Conference papers"),
     ("preprint", "Preprints"),

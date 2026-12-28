@@ -4294,6 +4294,92 @@
    "doi": "10.1002/eer2.70072",
    "status": "published",
    "verified": "Crossref; listed in ORCID (weekly update 2026-12-28)"
+  },
+  {
+   "id": "auto-10-1007-s10854-026-18911-4",
+   "type": "article",
+   "year": 2026,
+   "title": "Green synthesis of ZnO nanoparticles using Solanum lycopersicum var. cerasiforme extract for the photocatalytic degradation of pharmaceutical and dye pollutants in aqueous media",
+   "authors": [
+    {
+     "given": "A.",
+     "family": "Moreno Meza",
+     "me": false
+    },
+    {
+     "given": "O. J.",
+     "family": "Nava",
+     "me": false
+    },
+    {
+     "given": "A. R.",
+     "family": "Vilchis Néstor",
+     "me": false
+    },
+    {
+     "given": "E.",
+     "family": "Inzunza González",
+     "me": true
+    },
+    {
+     "given": "R.",
+     "family": "Palma Goyes",
+     "me": false
+    },
+    {
+     "given": "A.",
+     "family": "Pérez Sánchez",
+     "me": false
+    },
+    {
+     "given": "K. P.",
+     "family": "Valdez Núñez",
+     "me": false
+    },
+    {
+     "given": "P. A.",
+     "family": "Luque Morales",
+     "me": false
+    }
+   ],
+   "venue": "Journal of Materials Science: Materials in Electronics",
+   "volume": "37",
+   "issue": "33",
+   "pages": null,
+   "article_number": "2455",
+   "status": "published",
+   "publisher": "Springer Science and Business Media LLC",
+   "doi": "10.1007/s10854-026-18911-4",
+   "verified": "Crossref; listed in ORCID; surnames checked by hand 2026-12-28"
+  },
+  {
+   "id": "auto-10-3390-books978-3-7258-9010-1",
+   "type": "book",
+   "year": 2026,
+   "title": "Advancements in Medical and Assistive Technologies Using Artificial Intelligence and Deep Learning Techniques",
+   "venue": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "status": "published",
+   "publisher": "MDPI",
+   "doi": "10.3390/books978-3-7258-9010-1",
+   "verified": "Crossref; listed in ORCID; added by hand 2026-12-28",
+   "authors": [],
+   "editors": [
+    {
+     "given": "Fabrizio",
+     "family": "Stasolla",
+     "me": false
+    },
+    {
+     "given": "Everardo",
+     "family": "Inzunza-González",
+     "me": true
+    }
+   ],
+   "isbn": "978-3-7258-9010-1"
   }
  ],
  "data_software": [
