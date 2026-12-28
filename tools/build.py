@@ -230,7 +230,7 @@ def metrics_block():
 def stats_block():
     rows = [
         (COUNT["article"], "peer-reviewed journal articles"),
-        (COUNT["book"], "edited book (CRC Press)"),
+        (COUNT["book"], "edited books (CRC Press, MDPI)"),
         (COUNT["chapter"], "book chapters (Springer, CRC Press)"),
         (len(DATA["ip"]["patents"]), "patents granted (IMPI, Mexico)"),
         (len(DATA["ip"]["software"]), "software copyright registrations"),
