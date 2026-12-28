@@ -2,7 +2,7 @@
  "schema": "cv-academico/1.0",
  "meta": {
   "language": "en",
-  "updated": "2026-10-30",
+  "updated": "2026-12-28",
   "sources": [
    "Mexican researcher CV (CVU, SECIHTI), single profile, cut-off date 16 August 2026",
    "Public ORCID record 0000-0002-7994-9774 (accessed 30 October 2026)",
@@ -4242,6 +4242,58 @@
    "verified": "CVU",
    "chapter": "29",
    "isbn": "978-0-692-82901-1"
+  },
+  {
+   "id": "auto-10-1002-eer2-70072",
+   "type": "article",
+   "year": 2026,
+   "title": "AI for Urban Resilience: Smartphone‐Based Building Typology Mapping to Support Seismic Vulnerability Assessment",
+   "authors": [
+    {
+     "given": "Sanjeev",
+     "family": "Bhatta",
+     "me": false
+    },
+    {
+     "given": "Ji",
+     "family": "Dang",
+     "me": false
+    },
+    {
+     "given": "Anjana",
+     "family": "Bhatta",
+     "me": false
+    },
+    {
+     "given": "Rekha",
+     "family": "Shrestha",
+     "me": false
+    },
+    {
+     "given": "Xiaowei",
+     "family": "Cheng",
+     "me": false
+    },
+    {
+     "given": "İzzettin",
+     "family": "Kutlu",
+     "me": false
+    },
+    {
+     "given": "Everardo Inzunza",
+     "family": "González",
+     "me": true
+    }
+   ],
+   "venue": "Earthquake Engineering and Resilience",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": "eer2.70072",
+   "publisher": "Wiley",
+   "doi": "10.1002/eer2.70072",
+   "status": "published",
+   "verified": "Crossref; listed in ORCID (weekly update 2026-12-28)"
   }
  ],
  "data_software": [
